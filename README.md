@@ -1,6 +1,11 @@
 <div align="center">
 
-# Agentzzz Lite
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/media/banner-dark.png">
+  <img src="docs/media/banner-light.png" alt="Agentzzz Lite, a Shitakoi 下恋 app: one Claude, 20 roles" width="100%">
+</picture>
+
+<br>
 
 <b>English</b> · <a href="README.es.md">Español</a>
 
