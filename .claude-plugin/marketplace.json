@@ -1,0 +1,14 @@
+{
+  "name": "agentzzz-lite",
+  "description": "Agentzzz Lite: a team of roles for Claude chat and Claude Duet.",
+  "owner": {
+    "name": "Shitakoi"
+  },
+  "plugins": [
+    {
+      "name": "agentzzz-lite",
+      "source": "./",
+      "description": "For Claude chat and Claude Duet. One Claude that takes the team role each task needs."
+    }
+  ]
+}
