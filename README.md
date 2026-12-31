@@ -22,7 +22,7 @@ Agentzzz Lite is a skill for Claude. You ask for something, and Claude takes the
 It is a single Claude switching between 20 roles, one at a time. It cannot run several agents at once or give each task its own model. For that there is [Agentzzz](https://github.com/kkshiiit/agentzzz), which only works in Claude Code.
 
 > [!NOTE]
-> New: not yet tested in Claude chat or Claude Duet.
+> It has been used in Claude chat. It has not been tested in Claude Duet yet.
 
 ## Install
 
@@ -40,10 +40,15 @@ Say "use Agentzzz" and what you need:
 - "Use Agentzzz and write a post to announce my shop."
 - "Have the team check this text."
 - "I want the newcomer to look at my idea."
+- "Use Agentzzz and review this screen of my app" (with a screenshot).
 
 On every job it looks things up on its own first, shows you where things are in a picture when it can, and warns you about risks before you start.
 
 The first time, it offers a few short questions so it can adapt to you. You can skip them.
+
+## Apps, websites and documents
+
+To design or review something people look at, Claude opens the matching guide: Android (widgets included), iPhone and iPad, desktop, web, landing page, dashboard with charts, or document (a PDF, spreadsheet or image to share). Each one ends with a checklist, and Claude tells you what it could not verify. They are the same [guides as Agentzzz](https://github.com/kkshiiit/agentzzz/tree/main/guias), which also lists the open skills they learned from. The guides are in Spanish; Claude answers in your language.
 
 ## The roles
 

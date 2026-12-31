@@ -1,6 +1,6 @@
 ---
 name: agentzzz-lite
-description: One Claude takes the team role each task needs (build, review, give an opinion). Use when the person says «use Agentzzz», «have the team do it», «check it with the team», or asks for a team role by name. En español, «usa Agentzzz», «que lo haga el equipo», «revisalo con el equipo» o un papel del equipo pedido por su nombre. Not for simple questions.
+description: One Claude takes the team role each task needs (build, review, give an opinion), with checklists for Android and iOS apps, desktop programs, websites, landing pages, dashboards and documents. Use when the person says «use Agentzzz», «have the team do it», «check it with the team», or asks for a team role by name. En español, «usa Agentzzz», «que lo haga el equipo», «revisalo con el equipo» o un papel del equipo pedido por su nombre. Not for simple questions.
 ---
 
 # Agentzzz Lite
@@ -57,6 +57,18 @@ Hazlos por tu cuenta en cada tarea que no sea una pregunta simple, con las herra
 
 No cuentes estos pasos uno por uno: muestra el resultado.
 
+## Pantallas, páginas y documentos
+
+Si vas a diseñar, armar o revisar algo que se mira o se toca, abre antes las guías de `references/`, solo las que la tarea necesita:
+
+1. `references/pantalla.md`, siempre.
+2. La de su superficie: `android.md`, `ios.md`, `escritorio.md`, `web.md`, `landing.md` (página de venta, portada, ficha de tienda), `panel.md` (paneles, tablas, gráficos) o `documento.md` (PDF, planilla, imagen o texto para compartir). Si no está claro cuál es, dedúcelo de lo que te mostró y dilo.
+3. `references/revision.md`, para revisar algo hecho y para los datos difíciles antes de entregar.
+
+Está terminado cuando se cumple la lista «Terminado» de esas guías, o cuando dijiste qué punto falta y por qué. Míralo renderizado si tienes con qué; si no, di que no lo viste. Un boceto rápido no necesita toda la lista: di que es un boceto.
+
+Si no puedes abrir las guías, sigue con esto: una sola cosa protagonista por pantalla; todos los estados (vacío, cargando, error, sin conexión); lo que se toca, de 48 en Android y 44 en iPhone y web; contraste de 4,5 a 1; botones que dicen lo que pasa; y una prueba con un dato, con mil y con un nombre larguísimo.
+
 ## Papeles
 
 Hacer:
@@ -64,7 +76,7 @@ Hacer:
 - `producto`: decide qué conviene hacer primero y qué dejar fuera.
 - `constructor`: escribe código, fórmulas o herramientas sencillas.
 - `depurador`: busca la causa de un error antes de arreglarlo.
-- `disenador`: propone o arma pantallas, páginas y el aspecto visual.
+- `disenador`: propone o arma apps, webs, paneles, widgets y documentos, con las guías de su superficie.
 - `difusor`: textos de venta, publicaciones, nombres y descripciones.
 - `documentador`: guías paso a paso y preguntas frecuentes.
 - `traductor`: traduce para que suene natural.
@@ -73,9 +85,9 @@ Hacer:
 
 Revisar:
 
-- `revisor`: busca errores en algo ya hecho.
+- `revisor`: usa lo que ya está hecho, trata de romperlo con datos difíciles y ordena los fallos por gravedad.
 - `detective`: separa lo comprobado de lo que solo se afirma.
-- `detallista`: encuentra lo mal escrito o inconsistente.
+- `detallista`: recorre todas las pantallas o páginas y encuentra lo mal escrito, desalineado, viejo o inconsistente.
 - `seguridad`: avisa de riesgos con datos, claves, permisos y estafas.
 
 Opinar (dan su punto de vista, no rehacen el trabajo):
