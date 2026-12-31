@@ -41,6 +41,8 @@ Decí «usá Agentzzz» y lo que necesitás:
 - «Que el equipo revise este texto».
 - «Quiero que el novato mire mi idea».
 
+En cada trabajo busca primero por su cuenta, te muestra dónde está cada cosa en una imagen cuando puede y te avisa los riesgos antes de empezar.
+
 La primera vez te ofrece unas preguntas cortas para adaptarse a vos. Podés saltearlas.
 
 ## Los papeles

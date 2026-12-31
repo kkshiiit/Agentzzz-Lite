@@ -41,6 +41,8 @@ Say "use Agentzzz" and what you need:
 - "Have the team check this text."
 - "I want the newcomer to look at my idea."
 
+On every job it looks things up on its own first, shows you where things are in a picture when it can, and warns you about risks before you start.
+
 The first time, it offers a few short questions so it can adapt to you. You can skip them.
 
 ## The roles
