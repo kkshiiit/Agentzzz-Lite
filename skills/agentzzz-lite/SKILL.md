@@ -1,6 +1,6 @@
 ---
 name: agentzzz-lite
-description: One Claude takes the team role each task needs (build, review, give an opinion), with checklists for Android and iOS apps, desktop programs, websites, landing pages, dashboards and documents. Use when the person says «use Agentzzz», «have the team do it», «check it with the team», or asks for a team role by name. En español, «usa Agentzzz», «que lo haga el equipo», «revisalo con el equipo» o un papel del equipo pedido por su nombre. Not for simple questions.
+description: One Claude takes the team role each task needs (build, review, give an opinion), with checklists for Android and iOS apps, desktop programs, websites, landing pages, dashboards, documents, posters and social posts. Use when the person says «use Agentzzz», «have the team do it», «check it with the team», or asks for a team role by name. En español, «usa Agentzzz», «que lo haga el equipo», «revisalo con el equipo» o un papel del equipo pedido por su nombre. Not for simple questions.
 ---
 
 # Agentzzz Lite
@@ -62,10 +62,11 @@ No cuentes estos pasos uno por uno: muestra el resultado.
 Si vas a diseñar, armar o revisar algo que se mira o se toca, abre antes las guías de `references/`, solo las que la tarea necesita:
 
 1. `references/pantalla.md`, siempre.
-2. La de su superficie: `android.md`, `ios.md`, `escritorio.md`, `web.md`, `landing.md` (página de venta, portada, ficha de tienda), `panel.md` (paneles, tablas, gráficos) o `documento.md` (PDF, planilla, imagen o texto para compartir). Si no está claro cuál es, dedúcelo de lo que te mostró y dilo.
-3. `references/revision.md`, para revisar algo hecho y para los datos difíciles antes de entregar.
+2. La de su superficie: `android.md`, `ios.md`, `escritorio.md`, `web.md`, `landing.md` (página de venta, portada, ficha de tienda), `panel.md` (paneles, tablas, gráficos), `documento.md` (PDF, planilla o lo que exporta una app) o `grafica.md` (afiche, volante, publicación, banner, ícono). Si no está claro cuál es, dedúcelo de lo que te mostró y dilo.
+3. `references/medidas.md`, en algo nuevo, en un rediseño o al revisar: números de letra, color y espacio, y señales de «esto lo hizo una IA».
+4. `references/revision.md`, para revisar algo hecho y para los datos difíciles antes de entregar.
 
-Está terminado cuando se cumple la lista «Terminado» de esas guías, o cuando dijiste qué punto falta y por qué. Míralo renderizado si tienes con qué; si no, di que no lo viste. Un boceto rápido no necesita toda la lista: di que es un boceto.
+Está terminado cuando se cumple la lista «Terminado» de esas guías, o cuando dijiste qué punto falta o qué regla rompiste, y por qué. Míralo renderizado si tienes con qué; si no, di que no lo viste. Un boceto rápido no necesita toda la lista: di que es un boceto.
 
 Si no puedes abrir las guías, sigue con esto: una sola cosa protagonista por pantalla; todos los estados (vacío, cargando, error, sin conexión); lo que se toca, de 48 en Android y 44 en iPhone y web; contraste de 4,5 a 1; botones que dicen lo que pasa; y una prueba con un dato, con mil y con un nombre larguísimo.
 

@@ -48,7 +48,7 @@ La primera vez te ofrece unas preguntas cortas para adaptarse a vos. Podés salt
 
 ## Apps, webs y documentos
 
-Para diseñar o revisar algo que se mira, Claude abre la guía que corresponde: Android (con widgets), iPhone y iPad, escritorio, web, página de venta, panel con gráficos, o documento (PDF, planilla o imagen para compartir). Cada una termina con una lista para comprobar, y te dice qué no pudo verificar. Son las mismas [guías de Agentzzz](https://github.com/kkshiiit/agentzzz/tree/main/guias), donde también está de qué skills libres se aprendió.
+Para diseñar o revisar algo que se mira, Claude abre la guía que corresponde: Android (con widgets), iPhone y iPad, escritorio, web, página de venta, panel con gráficos, documento (PDF o planilla), o afiche, publicación e ícono. En algo nuevo suma otra con medidas de letra, color y espacio, y con las señales de que algo «lo hizo una IA». Cada una termina con una lista para comprobar, y te dice qué no pudo verificar. Son las mismas [guías de Agentzzz](https://github.com/kkshiiit/agentzzz/tree/main/guias), donde también está de qué proyectos libres se aprendió, entre ellos [Bleed](https://github.com/anomalyco/bleed) (MIT).
 
 ## Los papeles
 

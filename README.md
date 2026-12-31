@@ -48,7 +48,7 @@ The first time, it offers a few short questions so it can adapt to you. You can 
 
 ## Apps, websites and documents
 
-To design or review something people look at, Claude opens the matching guide: Android (widgets included), iPhone and iPad, desktop, web, landing page, dashboard with charts, or document (a PDF, spreadsheet or image to share). Each one ends with a checklist, and Claude tells you what it could not verify. They are the same [guides as Agentzzz](https://github.com/kkshiiit/agentzzz/tree/main/guias), which also lists the open skills they learned from. The guides are in Spanish; Claude answers in your language.
+To design or review something people look at, Claude opens the matching guide: Android (widgets included), iPhone and iPad, desktop, web, landing page, dashboard with charts, document (a PDF or spreadsheet), or poster, social post and icon. For anything new it adds one with numbers for type, color and spacing, and the signs that "an AI made this". Each one ends with a checklist, and Claude tells you what it could not verify. They are the same [guides as Agentzzz](https://github.com/kkshiiit/agentzzz/tree/main/guias), which also lists the open projects they learned from, [Bleed](https://github.com/anomalyco/bleed) (MIT) among them. The guides are in Spanish; Claude answers in your language.
 
 ## The roles
 
